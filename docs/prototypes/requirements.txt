@@ -1,0 +1,8 @@
+instagrapi
+openai-whisper
+ffmpeg-python
+openai
+httpx
+google-api-python-client
+google-auth
+python-dotenv
